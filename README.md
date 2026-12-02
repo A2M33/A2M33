@@ -32,6 +32,28 @@ I want to start an Ausbildung in Germany, as Fachinformatiker or in Automatisier
       <br><sub>Webcam posture and break reminders in the tray. Runs offline.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="25%" valign="top" align="center">
+      <a href="https://a2m33.github.io/artikel/"><img src="assets/shots/artikel.png" width="220" alt="The artikel practice screen: der Bus answered wrong as die, with the plural and today's score below"></a>
+      <br><a href="https://github.com/A2M33/artikel"><b>artikel</b></a>
+      <br><sub>Practise der, die and das on 909 German nouns, A1 to B1. <a href="https://a2m33.github.io/artikel/">Demo</a></sub>
+    </td>
+    <td width="25%" valign="top" align="center">
+      <a href="https://github.com/A2M33/hear-it"><img src="assets/shots/hear-it.png" width="220" alt="A hear-it frame: a shop page with the cart button outlined in red and the caption Button has no name"></a>
+      <br><a href="https://github.com/A2M33/hear-it"><b>hear-it</b></a>
+      <br><sub>Claude Code skill that reads a page aloud like a screen reader and records it as MP4.</sub>
+    </td>
+    <td width="25%" valign="top" align="center">
+      <a href="https://github.com/A2M33/mixinsmith"><img src="assets/shots/mixinsmith.png" width="220" alt="mcsrc output: LivingEntity has no method hurt, and in yarn mappings the name is Entity#damage"></a>
+      <br><a href="https://github.com/A2M33/mixinsmith"><b>mixinsmith</b></a>
+      <br><sub>Lets coding agents look up the real Fabric and NeoForge API of a Minecraft mod.</sub>
+    </td>
+    <td width="25%" valign="top" align="center">
+      <a href="https://github.com/A2M33/works-on-my-machine"><img src="assets/shots/works-on-my-machine.png" width="220" alt="works-on-my-machine report: works on ali, fails on sara, with Node missing and a missing environment variable as causes"></a>
+      <br><a href="https://github.com/A2M33/works-on-my-machine"><b>works-on-my-machine</b></a>
+      <br><sub>Compares two machines and lists why a project runs on one and fails on the other.</sub>
+    </td>
+  </tr>
 </table>
 
 ## Tech stack
