@@ -1,7 +1,5 @@
 # Amin Mohammadi
 
-I build developer tools for right-to-left languages. Right now that means Persian, Arabic and Hebrew in xterm.js, the terminal inside VS Code, Cursor and Tabby.
-
 <a href="mailto:a2m33business@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://x.com/A2M33_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 
