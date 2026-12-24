@@ -5,9 +5,9 @@
 
 ## Project
 
-<a href="https://github.com/A2M33/xterm-addon-bidi"><img src="assets/shots/bidi-demo.gif" width="100%" alt="The same commands in two VS Code terminals: on the left Persian letters stand apart and run backwards, on the right they join and read right to left"></a>
+<a href="https://github.com/A2M33/xterm-addon-bidi"><img src="assets/shots/bidi-demo.gif" width="100%" alt="The same commands in two VS Code terminals: in the top one Persian letters stand apart and run backwards, in the bottom one they join and read right to left"></a>
 
-**[xterm-addon-bidi](https://github.com/A2M33/xterm-addon-bidi)**: right-to-left text for the terminals in VS Code, Cursor and Tabby. Left is the VS Code terminal, right is the same shell with the addon.
+**[xterm-addon-bidi](https://github.com/A2M33/xterm-addon-bidi)**: right-to-left text for the terminals in VS Code, Cursor and Tabby. Top is the VS Code terminal, bottom is the same shell with the addon.
 
 [Try it in the browser](https://a2m33.github.io/xterm-addon-bidi/) · [VS Code and Cursor](https://github.com/A2M33/bidi-terminal) · [Tabby](https://github.com/A2M33/tabby-bidi) · [npm](https://www.npmjs.com/package/xterm-addon-bidi)
 
