@@ -5,15 +5,11 @@
 
 ## Project
 
-<table>
-  <tr>
-    <td width="460" valign="top" align="center">
-      <a href="https://github.com/A2M33/xterm-addon-bidi"><img src="assets/shots/xterm-addon-bidi-after.png" width="440" alt="Persian, Arabic and Hebrew shell output in xterm.js with the addon: joined letters, right-to-left order, intact paths"></a>
-      <br><a href="https://github.com/A2M33/xterm-addon-bidi"><b>xterm-addon-bidi</b></a>
-      <br><sub>Right-to-left text for the terminals in VS Code, Cursor and Tabby. On <a href="https://www.npmjs.com/package/xterm-addon-bidi">npm</a>.</sub>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/A2M33/xterm-addon-bidi"><img src="assets/shots/bidi-demo.gif" width="100%" alt="The same commands in two VS Code terminals: on the left Persian letters stand apart and run backwards, on the right they join and read right to left"></a>
+
+**[xterm-addon-bidi](https://github.com/A2M33/xterm-addon-bidi)**: right-to-left text for the terminals in VS Code, Cursor and Tabby. Left is the VS Code terminal, right is the same shell with the addon.
+
+[Try it in the browser](https://a2m33.github.io/xterm-addon-bidi/) · [VS Code and Cursor](https://github.com/A2M33/bidi-terminal) · [Tabby](https://github.com/A2M33/tabby-bidi) · [npm](https://www.npmjs.com/package/xterm-addon-bidi)
 
 ## Tech stack
 
